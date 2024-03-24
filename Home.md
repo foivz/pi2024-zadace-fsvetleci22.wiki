@@ -35,7 +35,7 @@ Kao što je već rečeno softver će biti baziran na sustavu mjesečnih pretplat
 Aplikacija “MyDoc” omogućava 3 primarne usluge. Prva od njih su konzultacija s liječnikom opće prakse. Za ovu uslugu postoje 4 mogućnosti: Health basic (2 mjesečne besplatne konzultacije), health advanced (4 mjesečne besplatne konzultacije), Health premium (sedam mjesečnih besplatnih konzultacija) te jednokratne konzultacije s liječnikom opće prakse. Druga primarna usluga je vađenje krvi. Ona se može izvršiti mobilno (stručan tim dolazi do pacijenta). Treća primarna usluga je da jedan od dostupnih ugovorenih liječnika izlazi na lokaciju korisnika te obavlja pregled uživo. <br>
 
 
-Uvođenjem aplikacije “MyDoc” u praksu, korisnici bi izbjegli redove čekanja te bi imali mogućnost puno bržeg profesionalnog odgovora pomoću online konzultacija s liječnikom opće prakse bez potrebe da odlaze do liječnika.
+Uvođenjem aplikacije “MyDoc” u praksu, korisnici bi izbjegli redove čekanja te bi imali mogućnost puno bržeg odgovora pomoću online konzultacija s liječnikom opće prakse bez potrebe da odlaze do liječnika.
 
 ### 1.3. Definicije, akronimi i skraćenice
 Iksica – nefomralni naziv za studentsku iskaznicu kojom se dokazuje status studenta. <br>
