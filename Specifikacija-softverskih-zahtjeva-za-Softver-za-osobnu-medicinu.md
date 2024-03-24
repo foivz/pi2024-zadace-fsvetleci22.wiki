@@ -3,7 +3,7 @@
 > Akademska godina: 2023/24 <br>
 > Autor: Filip Svetlečić <br>
 > Datum: 22.3.2024 <br>
-## UVOD
+## 1.UVOD
 ### 1.1. Svrha
 Ovaj dokument predstavlja specifikaciju softverskih zahtjeva za desktop aplikaciju pod internim nazivom „MyDoc“ koji omogućava uslugu online konzultacija s liječnikom opće prakse te mogućnost zakazivanja termina pregleda ili vađenja krvi. Specifikacija zahtjeva izrađena je na temelju inicijalnih korisničkih zahtjeva dostavljenih od strane liječnika. Ciljana skupina specifikacije zahtjeva su dizajneri i programeri koji trebaju napraviti programsko rješenje, testeri koji će to programsko rješenje testirati i osigurati da radi pravilno te projekt menadžeri koji će upravljati projektom. <br>
 
