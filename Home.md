@@ -54,7 +54,15 @@ Zoom – aplikacija koja pruža uslugu video poziva. <br>
 ### 1.4. Reference
 1. “830-1998 - IEEE Recommended Practice for Software Requirements Specifications.” IEEE, 1998. [Online]. Available: http://ieeexplore.ieee.org/servlet/opac?punumber=5841
 
-### 1.5. Struktura dokumenta
+### 1.5. Struktura dokumenta 
+
+Poglavlje 2: Aplikaciju „MyDoc“ stavljamo u kontekst te opsisujemo interakciju s korisnicima, ali i s ostalim tehnologijama. Nakon toga prolazimo sažet opis funkcija koje će aplikacija sadržavati, karakteristike korisnika, ograničenja, pretpostavke i ovisnosti.
+
+Poglavlje 3: Za aplikaciju „MyDoc“ detaljno opisujemo funkcionalne zahtjeve te dinamiku realizacije zahtjeva.
+
+Poglavlje 4: Za aplikaciju „MyDoc“ opisujemo nefunkcionalne zahtjeve u domenama izgleda softvera i izvođenja softvera i okruženje
+
+Poglavlje 5: Pomoću skica vizualiziramo funkcionalnost i izgled aplikacije „MyDoc“.
 
 
 ## 2. OPĆENITI OPIS
