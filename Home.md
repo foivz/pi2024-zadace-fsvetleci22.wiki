@@ -104,7 +104,7 @@ Izvor/Porijeklo | Doktor opće prakse
 Identifikator |  FZ - 2
 -| -
 Zahtjev | Sustav će omogućiti studentima da pošalju svoju iksicu
-Obrazloženje | Aplikacija „MyDoc“ mora omogućiti studentima opciju da pošalju presliku svoje iksice kao dokaz da su student. Ako je iksica pravedna studentu će se dodijeliti 10% popusta na određene usluge.
+Obrazloženje | Aplikacija „MyDoc“ mora omogućiti studentima opciju da pošalju presliku svoje iksice kao dokaz da su student. Ako je iksica pravilno preslikana studentu će se dodijeliti 10% popusta na određene usluge.
 Način provjere | Sustav je trajno zabilježio podatak da je preslika iksice poslana
 Prioritet [1 - 5] | 2
 Izvor/Porijeklo | Doktor opće prakse
