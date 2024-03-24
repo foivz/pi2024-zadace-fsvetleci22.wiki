@@ -80,7 +80,7 @@ Budući korisnici softverskog rješenja „MyDoc“ očekuju od softvera sljede�
 * Evidencija koiko besplatnih konzultacija s doktorom opće prakse je iskorišteno <br>
 
 ### 2.3.Karakteristike proizvoda
-Korisnici koji će se koristiti aplikacijom „MyDoc“ su primarno studenti (iako aplikaciju mogu koristiti svi) te doktori opće prakse. U aplikaciji će biti omogućene dvije uloge: Doktor i Pacijent. U ulogu doktora moći će se prijaviti samo doktori opće prakse sa korisničkim imenom i lozinkom koji će im dodijeliti sustav HZZO, a u ulogu Pacijenta svi ostali. Svi doktori, ali i pacijenti posjeduju naprednu razinu računalne i tehničke pismenosti.
+Korisnici koji će se koristiti aplikacijom „MyDoc“ su primarno studenti (iako aplikaciju mogu koristiti svi) te doktori opće prakse. U aplikaciji će biti omogućene dvije uloge: Doktor i Pacijent. U ulogu doktora moći će se prijaviti samo doktori opće prakse sa korisničkim imenom i lozinkom koji će im dodijeliti sustav HZZO-a, a u ulogu Pacijenta svi ostali. Svi doktori, ali i pacijenti posjeduju naprednu razinu računalne i tehničke pismenosti.
 
 ### 2.4. Ograničenja
 U aplikaciji „MyDoc“ mora biti omogućena privatnost u razgovoru između doktora i pacijenta. Isto tako, samo ulozi Doktor mora biti omogućeno slanje poruke u kojem se tumači dobiveni nalaz. I doktor opće prakse i pacijent moraju imati omogućen pristup kameri i mikrofonu te instaliranu aplikaciju Zoom preko koje bi se odvijao video poziv. Od izvođača se očekuje da razvoj softverskog rješenja „MyDoc“ bude u skladu sa dobrim praksama struke.
