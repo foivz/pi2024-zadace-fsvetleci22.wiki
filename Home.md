@@ -119,10 +119,10 @@ Izvor/Porijeklo | Doktor opće prakse
 
 Identifikator |  FZ - 4
 -| -
-Zahtjev | Sustav će omogućiti korisniku plaćanje odabrane usluge karticom
-Obrazloženje | Aplikacija „MyDoc“ mora omogućiti korisniku mogućnost plačanja karticom. Nakon što korisnik odabere da želi platiti karticom mora mu se  otvoriti novi prozor u kojem može napisati potrebne podatke
-Način provjere | Nakon odrađenog plaćanja karticom, korisnik je dobio sve pogodnosti koje se nalaze u pojedinoj usluzi te je podatak o plaćanju trajno zapisan u sustavu.
-Prioritet [1 - 5] | 2
+Zahtjev | Sustav će omogućiti korisniku da plati pretplatu
+Obrazloženje | Aplikacija „MyDoc“ mora omogućiti korisniku mogućnost da plati određenu svotu koja je potrebna da bi se omogućila određena pretplata. To se čini pomoću salda koji korisnik ima na aplikaciji.
+Način provjere | Nakon uspješnog plaćanja pretplate korisniku se iznos na saldu smanjio te mu je omogućen pristup pretplati i svim pogodnostima koje ona ima.
+Prioritet [1 - 5] | 1
 Izvor/Porijeklo | Doktor opće prakse
 
 
