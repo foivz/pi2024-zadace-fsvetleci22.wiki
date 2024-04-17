@@ -158,14 +158,6 @@ Način provjere | Korisniku je na ekranu prikazan ispis svih doktora opće praks
 Prioritet [1 - 5] | 4
 Izvor/Porijeklo | Dokument o specifikaciji sustava
 
-Identifikator |  FZ - 9 
--| -
-Zahtjev | Sustav će omogućiti korisniku ispis svih pregleda na kojima je bio.
-Obrazloženje | Aplikacija „MyDoc“ korisniku mora omogućiti ispis svih pregleda na kojima je bio.
-Način provjere | Korisniku je na ekranu prikazan ispis svih pregleda na kojima je bio.
-Prioritet [1 - 5] | 4
-Izvor/Porijeklo | Dokument o specifikaciji sustava
-
 ### 3.1. Dinamika realizacije zahtjeva (engl. Apportioning of requirements)
 
 U inicijalnoj verziji softvera biti će realizirani samo zahtjevi sa najvećim prioritetom. To su:
