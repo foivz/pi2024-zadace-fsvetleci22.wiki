@@ -119,7 +119,7 @@ Izvor/Porijeklo | Dokument o specifikaciji sustava
 
 Identifikator |  FZ - 4
 -| -
-Zahtjev | Sustav će omogućiti korisniku da plati pretplatu
+Zahtjev | Sustav će omogućiti korisniku plaćanje pretplate
 Obrazloženje | Aplikacija „MyDoc“ mora omogućiti korisniku mogućnost da plati određenu svotu koja je potrebna da bi se omogućila određena pretplata. To se čini pomoću salda koji korisnik ima na aplikaciji.
 Način provjere | Nakon uspješnog plaćanja pretplate korisniku se iznos na saldu smanjio te mu je omogućen pristup pretplati i svim pogodnostima koje ona ima.
 Prioritet [1 - 5] | 1
