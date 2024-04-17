@@ -152,9 +152,17 @@ Izvor/Porijeklo | Dokument o specifikaciji sustava
 
 Identifikator |  FZ - 8 
 -| -
-Zahtjev | Sustav će omogućiti ispis svih doktora opće prakse 
-Obrazloženje | Aplikacija „MyDoc“ korisniku mora omogućiti ispis svih dostupnih doktora opće prakse koje može odabrati kada se odluči na video poziv 
-Način provjere | Korisniku je na ekranu prikazan ispis svih doktora opće prakse koji su dostupni za video poziv
+Zahtjev | Sustav će omogućiti ispis svih korisnika s uslugama koje koriste
+Obrazloženje | Aplikacija „MyDoc“ omogućiti će ispis svih korisnika te za svakog korisnika usluge koje koriste 
+Način provjere | Na ekranu je ispisan popis svih korisnika i paketa koje koriste
+Prioritet [1 - 5] | 4
+Izvor/Porijeklo | Dokument o specifikaciji sustava
+
+Identifikator |  FZ - 9 
+-| -
+Zahtjev | Sustav će omogućiti ispis svih usluga koje su se koristile, a da nisu bile obuhvaćene korisničkim paketom
+Obrazloženje | Aplikacija „MyDoc“ omogućiti će ispis svih usluga koje su korisnici koristili, a da nisu bile obuhvaćene korisničkim paketom  
+Način provjere | Na ekranu je ispisan popis svih usluga koje su korisnici koristili, a koji nisu bili obuhvaćeni korisničkim paketom.
 Prioritet [1 - 5] | 4
 Izvor/Porijeklo | Dokument o specifikaciji sustava
 
@@ -164,13 +172,14 @@ U inicijalnoj verziji softvera biti će realizirani samo zahtjevi sa najvećim p
 * FZ - 1 - Sustav će omogućiti korisnicima prijavu u sustav
 * FZ - 2 - Sustav će omogućiti studentima da pošalju svoju iksicu
 * FZ - 3 - Sustav će omogućiti korisniku odabir usluge
-* FZ - 4 - Sustav će omogućiti korisniku plaćanje odabrane usluge karticom
+* FZ - 4 - Sustav će omogućiti korisniku plaćanje pretplate
 * FZ - 5 - Sustav će omogućiti korisniku odabir jednog od ugovorenih liječnika
 * FZ - 6 - Sustav će omogućiti korisniku prikaz dijagnoze
 
 U narednim verzijama planirana je realizacija ostalih zahtjeva:
 * FZ - 7 - Sustav će omogućiti korisniku izvještaj svih pregleda na kojima je bio
-* FZ - 8 - Sustav će omogućiti ispis svih doktora opće prakse
+* FZ - 8 - Sustav će omogućiti ispis svih korisnika s uslugama koje koriste
+* FZ - 9 - Sustav će omogućiti ispis svih usluga koje su se koristile, a da nisu bile obuhvaćene korisničkim paketom
 
 ## 4. NEFUNKCIONALNI ZAHTJEVI
 
