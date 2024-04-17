@@ -99,7 +99,7 @@ Zahtjev | Sustav će omogućiti korisnicima prijavu u sustav
 Obrazloženje | Aplikacija „MyDoc“ mora omogućiti korisnicima prijavu u sustav na temelju čega će se odrediti uloga koju korisnik ima u sustavu.
 Način provjere | Nakon uspješne prijave korisniku je omogućen rad s aplikacijom.
 Prioritet [1 - 5] | 1
-Izvor/Porijeklo | Doktor opće prakse
+Izvor/Porijeklo | Dokument o specifikaciji sustava
 
 Identifikator |  FZ - 2
 -| -
@@ -107,7 +107,7 @@ Zahtjev | Sustav će omogućiti studentima da pošalju svoju iksicu
 Obrazloženje | Aplikacija „MyDoc“ mora omogućiti studentima opciju da pošalju presliku svoje iksice kao dokaz da su student. Ako je iksica pravilno preslikana studentu će se dodijeliti 10% popusta na određene usluge.
 Način provjere | Sustav je trajno zabilježio podatak da je preslika iksice poslana
 Prioritet [1 - 5] | 2
-Izvor/Porijeklo | Doktor opće prakse
+Izvor/Porijeklo | Dokument o specifikaciji sustava
 
 Identifikator |  FZ - 3
 -| -
@@ -115,7 +115,7 @@ Zahtjev | Sustav će omogućiti korisniku odabir usluge
 Obrazloženje | Aplikacija „MyDoc“ mora omogućiti korisniku da izabere koju uslugu želi. Popis svih usluga nalazi se u tablici 1.
 Način provjere | U sustavu je trajno zapisan podatak koju je uslugu korisnik uzeo.
 Prioritet [1 - 5] | 1
-Izvor/Porijeklo | Doktor opće prakse
+Izvor/Porijeklo | Dokument o specifikaciji sustava
 
 Identifikator |  FZ - 4
 -| -
@@ -123,7 +123,7 @@ Zahtjev | Sustav će omogućiti korisniku da plati pretplatu
 Obrazloženje | Aplikacija „MyDoc“ mora omogućiti korisniku mogućnost da plati određenu svotu koja je potrebna da bi se omogućila određena pretplata. To se čini pomoću salda koji korisnik ima na aplikaciji.
 Način provjere | Nakon uspješnog plaćanja pretplate korisniku se iznos na saldu smanjio te mu je omogućen pristup pretplati i svim pogodnostima koje ona ima.
 Prioritet [1 - 5] | 1
-Izvor/Porijeklo | Doktor opće prakse
+Izvor/Porijeklo | Dokument o specifikaciji sustava
 
 
 Identifikator |  FZ - 5
@@ -132,7 +132,7 @@ Zahtjev | Sustav će omogućiti korisniku odabir jednog od ugovorenih liječnika
 Obrazloženje | Aplikacija „MyDoc“ korisniku mora omogućiti odabir jednog od ugovorenih liječnika s kojim će obaviti video poziv preko aplikacije ZOOM.
 Način provjere | Nakon uspješnog odabira jednog od liječnika, tome liječniku dolazi poruka u aplikaciji.
 Prioritet [1 - 5] | 1
-Izvor/Porijeklo | Doktor opće prakse
+Izvor/Porijeklo | Dokument o specifikaciji sustava
 
 Identifikator |  FZ - 6
 -| -
@@ -140,7 +140,7 @@ Zahtjev | Sustav će omogućiti korisniku prikaz dijagnoze
 Obrazloženje | Aplikacija „MyDoc“ korisniku mora omogućiti da vidi kakvu je dijagnozu liječnik napisao za taj pregled.
 Način provjere | Nakon što je liječnik poslao dijagnozu, korisniku je ta ista dijagnoza vidljiva te je trajno zapisana u sustavu.
 Prioritet [1 - 5] | 1
-Izvor/Porijeklo | Doktor opće prakse
+Izvor/Porijeklo | Dokument o specifikaciji sustava
 
 Identifikator |  FZ - 7
 -| -
@@ -148,7 +148,7 @@ Zahtjev | Sustav će omogućiti korisniku izvještaj svih pregleda na kojima je 
 Obrazloženje | Aplikacija „MyDoc“ pacijentu mora omogućiti prikaz izvještaja svih pregleda na kojima je bio kako bi znao koliko još besplatnih konzultacija ima.
 Način provjere | Nakon odabira opcije ispisa svih proteklih pregleda pacijentu je na ekran ispisan izvještaj u kojem su ispisani svi pregledi na kojima je bio
 Prioritet [1 - 5] | 4
-Izvor/Porijeklo | Doktor opće prakse
+Izvor/Porijeklo | Dokument o specifikaciji sustava
 
 Identifikator |  FZ - 8 
 -| -
@@ -156,7 +156,7 @@ Zahtjev | Sustav će omogućiti ispis svih doktora opće prakse
 Obrazloženje | Aplikacija „MyDoc“ korisniku mora omogućiti ispis svih dostupnih doktora opće prakse koje može odabrati kada se odluči na video poziv 
 Način provjere | Korisniku je na ekranu prikazan ispis svih doktora opće prakse koji su dostupni za video poziv
 Prioritet [1 - 5] | 4
-Izvor/Porijeklo | Doktor opće prakse
+Izvor/Porijeklo | Dokument o specifikaciji sustava
 
 ### 3.1. Dinamika realizacije zahtjeva (engl. Apportioning of requirements)
 
